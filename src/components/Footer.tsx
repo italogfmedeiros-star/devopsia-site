@@ -45,6 +45,10 @@ export function Footer() {
             <span aria-hidden="true" className="hidden text-white/15 sm:inline">
               ·
             </span>
+            <p className="whitespace-nowrap">CNPJ 54.777.019/0001-78</p>
+            <span aria-hidden="true" className="hidden text-white/15 sm:inline">
+              ·
+            </span>
             <Link href="/politica-de-privacidade" className="hover:text-foreground-muted">
               Política de Privacidade
             </Link>
